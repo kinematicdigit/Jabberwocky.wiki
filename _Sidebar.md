@@ -2,7 +2,7 @@
 <summary>Introduction</summary>
   </br>
 
-  - [Welcome to Jabberwocky wiki!](https://github.com/fizzystech/toolhead/wiki)
+  - [Welcome to Jabberwocky wiki!](https://github.com/kinematicdigit/Jabberwocky/wiki)
   - [CAD Overview](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview)
 
 </details>
