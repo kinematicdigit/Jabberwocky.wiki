@@ -1,0 +1,27 @@
+<details open>
+<summary>Introduction</summary>
+  </br>
+
+  - [Welcome to Jabberwocky wiki!](https://github.com/fizzystech/toolhead/wiki)
+  - [CAD Overview](https://github.com/fizzystech/toolhead/wiki/CAD-Overview)
+
+</details>
+
+<details open>
+<summary>Preparing to build</summary>
+</br>
+
+  - [Hardware used]()
+  - [Electronics used]()
+</details>
+
+<details open>
+<summary>Building Jabberwocky Toolhead</summary>
+</br>
+
+  - [1. Extruder Assembly](https://github.com/fizzystech/toolhead/wiki/1.-Extruder-Assembly)
+  - [2. Extruder Front Cover]()
+
+
+
+</details>
