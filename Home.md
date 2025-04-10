@@ -1,6 +1,6 @@
 # WELCOME TO JABBERWOCKY
 
-![Jabberwocky Toolhead](https://github.com/fizzystech/toolhead/blob/main/images/Promo%20Pic1.png)
+![Jabberwocky Toolhead](https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png)
 
 This new toolhead system is designed specifically to meet the high demands and requirements of filament changing units (FCU) and multi-material changer. 
 
