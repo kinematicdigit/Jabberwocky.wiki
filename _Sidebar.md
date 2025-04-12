@@ -19,7 +19,7 @@
 <summary>Building Jabberwocky Toolhead</summary>
 </br>
 
-  - [1. Extruder Assembly](https://github.com/fizzystech/toolhead/wiki/1.-Extruder-Assembly)
+  - [1. Extruder Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/1.-Extruder-Assembly)
   - [2. Extruder Front Cover]()
 
 
