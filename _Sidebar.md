@@ -20,7 +20,8 @@
 </br>
 
   - [1. Extruder Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/1.-Extruder-Assembly)
-  - [2. Extruder Front Cover](https://github.com/kinematicdigit/Jabberwocky/wiki/2.-Extruder-Front-Cover)
+  - [2. Extruder Front Cover Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/2.-Extruder-Front-Cover)
+  - [3. Lower Toolhead Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/3.-Lower-Toolhead)
 
 
 
