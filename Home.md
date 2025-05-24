@@ -1,11 +1,14 @@
 # WELCOME TO JABBERWOCKY
 
-![Jabberwocky Toolhead](https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png)
+<img src="[/path/to/image.png](https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png)" align="left" width="200px"/>
+Jabberwocky Toolhead System
 
-This new toolhead system is designed specifically to meet the high demands and requirements of filament changing units (FCU) and multi-material changer. 
+The Jabberwocky Toolhead is a next-generation system engineered to meet the demanding requirements of Filament Changing Units (FCUs) and multi-material changers.
 
-The extruder is a new system that has been designed specifically to handle the heavy load and unloading of FCUs. It is powered by dual  LDO non-threaded Orbiter gears pared a BondTech compound drive gear in an offset configuration. The entire system offers a balance of torque and speed, while giving a greater amount of surface contact with the filament to keep it stable and well managed.
+At its core is a completely reimagined extruder, designed specifically to handle the rigorous load and unload cycles associated with FCUs. It is driven by dual LDO non-threaded Orbiter gears paired with a BondTech compound drive gear in an offset configuration. This setup delivers an optimal balance of torque and speed, while maximizing filament surface contact to ensure stable, reliable feeding.
 
-Two filament sensors are also part of the extruder, offering symmetrical sensing from the extruder gear as well as built in lighting for status and illumination,
+The extruder also includes dual filament sensors, providing symmetrical sensing directly from the drive gears. Integrated lighting enhances visibility and offers real-time status indication.
 
-This system is specifically built with all the necessary electronics and cutters requirements of systems like ERCF. 
+Built with full support for systems like the Enraged Rabbit Carrot Feeder (ERCF), the Jabberwocky Toolhead includes all necessary electronics and filament cutter integrations—making it a ready-to-deploy solution for advanced multi-material 3D printing.
+
+<br clear="left"/>
