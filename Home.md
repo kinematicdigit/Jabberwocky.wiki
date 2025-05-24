@@ -1,6 +1,6 @@
 # WELCOME TO JABBERWOCKY
 
-<img src="(https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png)" align="left" width="200px"/>
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png" align="left" width="200px"/>
 Jabberwocky Toolhead System
 
 The Jabberwocky Toolhead is a next-generation system engineered to meet the demanding requirements of Filament Changing Units (FCUs) and multi-material changers.
