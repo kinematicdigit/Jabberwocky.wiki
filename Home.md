@@ -1,6 +1,6 @@
 # WELCOME TO JABBERWOCKY
 
-<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png" align="left" width="200px"/>
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/Promo%20Pic1.png" align="right" width="200px"/>
 The Jabberwocky Toolhead is a next-generation system engineered to meet the demanding requirements of Filament Changing Units (FCUs) and multi-material changers.
 
 At its core is a completely reimagined extruder, designed specifically to handle the rigorous load and unload cycles associated with FCUs. It is driven by dual LDO non-threaded Orbiter gears paired with a BondTech compound drive gear in an offset configuration. This setup delivers an optimal balance of torque and speed, while maximizing filament surface contact to ensure stable, reliable feeding.
