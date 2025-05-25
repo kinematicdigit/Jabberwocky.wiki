@@ -10,3 +10,4 @@ The extruder also includes dual filament sensors, providing symmetrical sensing 
 Built with full support for systems like the Enraged Rabbit Carrot Feeder (ERCF), the Jabberwocky Toolhead includes all necessary electronics and filament cutter integrations—making it a ready-to-deploy solution for advanced multi-material 3D printing.
 
 <br clear="left"/>
+[NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview)
