@@ -24,6 +24,7 @@
   - [3. Lower Toolhead Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/3.-Lower-Toolhead)
   - [4. Mount to printer](https://github.com/kinematicdigit/Jabberwocky/wiki/4.-Mount-to-printer)
     - [4.1. Voron 2.4 / Trident mounting](https://github.com/kinematicdigit/Jabberwocky/wiki/4.1.-Voron-2.4-&-Trident--mount)
+    - [4.2. Voron Micron](https://github.com/kinematicdigit/Jabberwocky/wiki/4.2.-Voron-Micron)
 
 
 
