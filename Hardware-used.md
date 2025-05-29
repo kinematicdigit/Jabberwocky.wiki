@@ -28,7 +28,7 @@ We’ve worked closely with LDO Motors, who have supplied us with premium-qualit
 | F682X-ZZ Bearing                                 | 2        |
 | MR84-ZZ Bearing                                  | 2        |
 | MR63-ZZ Bearings                                 | 2        |
-| IGUS PEEK Sleeve Bearings                        | 2        |
+| LDO PEEK Sleeve Bearings                        | 2        |
 | Orbiter Non-Threaded Gear                        | 2        |
 | Bondtech Integrated 44/17 Drive Gear             | 1        |
 
