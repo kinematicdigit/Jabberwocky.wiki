@@ -1,0 +1,11 @@
+While developing Jabberwocky, we've leveraged the latest, high-performance electronics hardware from LDO Motors to ensure reliability and precision. Below is a list of components included in the kit:
+
+| Electronics / Component                          | Quantity |
+| ------------------------------------------------ | -------- |
+| Night Hawk 36 Toolboard (kit)                    | 1        |
+| 2510 Axial Fan                                   | 1        |
+| 3010 Blower Fan                                  | 2        |
+| Omron D2F switch (no levers)                     | 2        |
+| Hotend - Phaetus Conch Kit                       | 1        |
+| LDO Dual-LED PCB                                 | 1        |
+| LDO-36STH20-1004AH(IG8T)                         | 1        |
