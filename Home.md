@@ -13,6 +13,4 @@ Built with full support for systems like the Enraged Rabbit Carrot Feeder and Bo
 <br clear="left"/>
 
 <br>
-<p>
-   <span text-align: center font-size: 30px href="https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview">NEXT</span>
-</p>
+###### [NEXT](https://github.com/fizzystech/ft_enderwire/wiki/CAD-Overview)
