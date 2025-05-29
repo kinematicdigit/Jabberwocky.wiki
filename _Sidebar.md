@@ -12,7 +12,7 @@
 </br>
 
   - [Hardware used](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
-  - [Electronics used]()
+  - [Electronics used](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
 </details>
 
 <details open>
