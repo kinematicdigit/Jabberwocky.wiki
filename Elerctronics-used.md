@@ -9,3 +9,5 @@ While developing Jabberwocky, we've leveraged the latest, high-performance elect
 | Hotend - Phaetus Conch Kit                       | 1        |
 | LDO Dual-LED PCB                                 | 1        |
 | LDO-36STH20-1004AH(IG8T)                         | 1        |
+
+[PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/1.-Extruder-Assembly)
