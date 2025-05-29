@@ -11,7 +11,7 @@
 <summary>Preparing to build</summary>
 </br>
 
-  - [Hardware used]()
+  - [Hardware used](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
   - [Electronics used]()
 </details>
 
