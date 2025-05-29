@@ -32,4 +32,4 @@ We’ve worked closely with LDO Motors, who have supplied us with premium-qualit
 | Orbiter Non-Threaded Gear                        | 2        |
 | Bondtech Integrated 44/17 Drive Gear             | 1        |
 
-[PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
+###### [PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
