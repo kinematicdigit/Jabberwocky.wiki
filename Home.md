@@ -9,6 +9,9 @@ The extruder also includes dual filament sensors, providing symmetrical sensing 
 
 Built with full support for systems like the Enraged Rabbit Carrot Feeder and Box Turtle, the Jabberwocky Toolhead includes all necessary electronics and filament cutter integrations—making it a ready-to-deploy solution for advanced multicolor 3D printing.
 
+Before you start printing Jabberwocky, it's highly recommended that you tune your printer to ensure dimensional accuracy. Proper calibration will help you get the best performance and fit from your prints.
+
+If you need a calibration model, Terrance has created the [Swiss Cheese Calibration Cube](https://www.printables.com/model/570510-swiss-cheese-calibration-cube), designed specifically to help dial in your settings.
 
 <br clear="left"/>
 
