@@ -10,7 +10,7 @@
 <details open>
 <summary>Preparing to build</summary>
 </br>
-
+  - [Printed parts](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-parts)
   - [Hardware used](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
   - [Electronics used](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
 </details>
