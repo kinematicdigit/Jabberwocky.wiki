@@ -3,8 +3,8 @@ While developing Jabberwocky, we've leveraged the latest, high-performance elect
 | Electronics / Component                          | Quantity |
 | ------------------------------------------------ | -------- |
 | LDO Night Hawk 36 Toolboard (kit)                | 1        |
-| LDO 2510 Axial Fan                               | 1        |
-| LDO3010 Blower Fan                               | 2        |
+| LDO 2510 Axial Fan (15,000 RPM .05A)             | 1        |
+| LDO 3010 Blower Fan (13,200 RPM .14A)            | 2        |
 | Pre-wired Omron D2F switch (no levers)           | 2        |
 | Hotend - Phaetus Conch Kit                       | 1        |
 | LDO Dual-LED PCB                                 | 1        |
