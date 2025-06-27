@@ -4,7 +4,7 @@ If you need a calibration model, Terrance has created the [Swiss Cheese Calibrat
 
 _Recommended Print settings:_
 
-* 4mm nozzle
+* 0.4mm nozzle
 * Translucent material for the LED diffuser
 * ABS or ASA (use only high quality filament, not plus)
 * .2mm layer height
