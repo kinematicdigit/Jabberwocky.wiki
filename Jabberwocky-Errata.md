@@ -3,16 +3,16 @@ Below are issues that could not be corrected in time for the Batch 1 release.
 Motor Mount Gear Mesh (Batch 1)
 For immediate release. The adjustment motor mount hole has been reduced to prevent the chances of the gears losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX gears. The updated file is located in the project GitHub repository.
 
-STLs/1. Extruder/[a] Motor_Mount.stl
+**STLs/1. Extruder/[a] Motor_Mount.stl**
 
 Filament Sensor Wiring Harness (Batch 1)
 For Batch 1 kit owners, please be aware that the yellow and black wires in the wiring harness for the filament sensor switches are reversed. The pins need to be swapped to ensure correct functionality before completing the installation.
 
-Loose Guidler T-Nut (Batch 1)
+**Loose Guidler T-Nut (Batch 1)**
 The T-nut used for the Guidler assembly may be loose, either initially or over time. It is recommended during the build to stuff the hole with three short pieces of 1.75mm filament to secure the nut. Once the filament is inserted, cut the ends flush. The nut will be held securely in place by the motor mount after assembly.
 
-Switch Depressor Alignment (Batch 1)
+**Switch Depressor Alignment (Batch 1)**
 To prevent misalignment of the filament sensors, the depressors on the switches must align with the latch side of the extruder body. Please refer to the build guide for image references. Once installed, test the alignment by inserting a piece of filament and listening for the audible "click" of the switch.
 
-Conch Mount Screw Update (Batch 1)
+**Conch Mount Screw Update (Batch 1)**
 A late update was made to the design after kits were finalized. The lower portion of the Conch Mount now utilizes two M2.5x8 screws. These screws eliminate the need for the drop-in T-nuts and top-mounted screws from the original design, making them redundant. This change also simplifies the removal of the hotend for maintenance.
