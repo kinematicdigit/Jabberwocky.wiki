@@ -1,7 +1,7 @@
 Below are issues that could not be corrected in time for the Batch 1 release.
 
 Motor Mount Gear Mesh (Batch 1)
-For immediate release. The adjustment motor mount hole has been reduced to prevent the chances of the gears losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX gears. The updated file is located in the project GitHub repository.
+For immediate release. The adjustment motor mount hole has been reduced to prevent the chances of the gears losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX gears. The updated file is located in the project GitHub repository. A washer is also available that is a simple temporary drop in solution that will prevent the loss of gear mesh. 
 
 **STLs/1. Extruder/[a] Motor_Mount.stl**
 
