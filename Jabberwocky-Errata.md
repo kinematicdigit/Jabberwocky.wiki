@@ -1,11 +1,11 @@
 Below are issues that could not be corrected in time for the Batch 1 release.
 
-Motor Mount Gear Mesh (Batch 1)
+**Motor Mount Gear Mesh (Batch 1)**
 For immediate release. The adjustment motor mount hole has been reduced to prevent the chances of the gears losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX gears. The updated file is located in the project GitHub repository. A printable washer is also available, which is a simple, temporary drop-in solution that will prevent the loss of gear mesh. 
 
-**STLs/1. Extruder/[a] Motor_Mount.stl**
+[STLs/1. Extruder/[a] Motor_Mount.stl](https://github.com/kinematicdigit/Jabberwocky/blob/main/STLs/1.%20Extruder/%5Ba%5D%20Motor_Mount.stl)
 
-Filament Sensor Wiring Harness (Batch 1)
+**Filament Sensor Wiring Harness (Batch 1)**
 For Batch 1 kit owners, please be aware that the yellow and black wires in the wiring harness for the filament sensor switches are reversed. The pins need to be swapped to ensure correct functionality before completing the installation.
 
 **Loose Guidler T-Nut (Batch 1)**
