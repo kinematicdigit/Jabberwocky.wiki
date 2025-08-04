@@ -1,4 +1,7 @@
-Below are issues that were corrected for Batch 2 and Batch 1 releases.
+Below are issues that were corrected for the Batch 2 and Batch 1 releases.
+
+**Nozzle on Conch (Batch 2)**
+Please check that the nozzles that were shipped with Batch 2 kits are tight. They should be hot-tightened after initial startup. This should not be tighter than hand-tight. If you have a nozzle torque wrench, this should be no more than 1N. Batch 1 Conch are integrated nozzles and do not require tightening. 
 
 **Front_Body_Emount (Batch 2)**
 Printed part has been adjusted to allow for the glue used in the new construction of Logo neopixel in Batch 2.
