@@ -1,13 +1,16 @@
 Below are issues that were corrected for the Batch 2 and Batch 1 releases.
 
+**V80 Parts**
+New Mid-body and Motor Mount for the Extruder has been released. Use this for both Batch 1 and Batch 2. This eliminates the need for using the two M8x.5mm spacers that are part of the bearing stack for the drive idler gear. A new pushfit installation tool has also been included. This version removes some tolerances and makes it easier to assemble the bearing assembly without the spacers falling out.
+
 **Nozzle on Conch (Batch 2)**
 Please check that the nozzles that were shipped with Batch 2 kits are tight. They should be hot-tightened after initial startup. This should not be tighter than hand-tight. If you have a nozzle torque wrench, this should be no more than 1N. Batch 1 Conch are integrated nozzles and do not require tightening. 
 
 **Front_Body_Emount (Batch 2)**
-Printed part has been adjusted to allow for the glue used in the new construction of Logo neopixel in Batch 2.
+Printed part has been adjusted to allow for the soldering glue used in the new construction of Logo neopixel in Batch 2.
 
 **Motor Mount Gear Mesh (Batch 1)**
-For immediate release. The adjustment motor mount hole has been reduced to prevent the chances of the gears losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX gears. The updated file is located in the project GitHub repository. A printable washer is also available, which is a simple, temporary drop-in solution that will prevent the loss of gear mesh. 
+For immediate release. The adjustment motor mount hole has been reduced to prevent the gears from losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX drive gear. The updated file is located in the project GitHub repository. A printable washer is also available, which is a simple, temporary drop-in solution that will prevent the loss of gear mesh (now integrated into the latest V80 part). 
 
 [STLs/1. Extruder/[a] Motor_Mount.stl](https://github.com/kinematicdigit/Jabberwocky/blob/main/STLs/1.%20Extruder/%5Ba%5D%20Motor_Mount.stl)
 
