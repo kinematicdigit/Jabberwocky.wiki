@@ -1,7 +1,7 @@
 Below are issues that were corrected for the Batch 2 and Batch 1 releases.
 
 **V80 Parts**
-New Mid-body and Motor Mount for the Extruder has been released. Use this for both Batch 1 and Batch 2. This eliminates the need for using the two M8x.5mm spacers that are part of the bearing stack for the drive idler gear. A new pushfit installation tool has also been included. This version removes some tolerances and makes it easier to assemble the bearing assembly without the spacers falling out.
+New Mid-body and Motor Mount for the Extruder has been released. Use this for both Batch 1 and Batch 2. This eliminates the need for using the two M8x.5mm spacers that are part of the bearing stack for the drive idler gear. A new push-fit installation tool has also been included. This version removes some tolerances and makes it easier to assemble the bearing assembly without the spacers falling out.
 
 **Nozzle on Conch (Batch 2)**
 Please check that the nozzles that were shipped with Batch 2 kits are tight. They should be hot-tightened after initial startup. This should not be tighter than hand-tight. If you have a nozzle torque wrench, this should be no more than 1N. Batch 1 Conch are integrated nozzles and do not require tightening. 
@@ -10,7 +10,7 @@ Please check that the nozzles that were shipped with Batch 2 kits are tight. The
 Printed part has been adjusted to allow for the soldering glue used in the new construction of Logo neopixel in Batch 2.
 
 **Motor Mount Gear Mesh (Batch 1)**
-For immediate release. The adjustment motor mount hole has been reduced to prevent the gears from losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX drive gear. The updated file is located in the project GitHub repository. A printable washer is also available, which is a simple, temporary drop-in solution that will prevent the loss of gear mesh (now integrated into the latest V80 part). 
+For immediate release. The adjustment motor mount hole has been reduced to prevent the gears from losing mesh. It is recommended to replace this part to prevent the motor from slipping and causing damage to the LGX drive gear. The updated file is located in the project GitHub repository. This is now integrated into the V80 update. An optional printable washer is also available, which is a simple, temporary drop-in solution that will prevent the loss of gear mesh.
 
 [STLs/1. Extruder/[a] Motor_Mount.stl](https://github.com/kinematicdigit/Jabberwocky/blob/main/STLs/1.%20Extruder/%5Ba%5D%20Motor_Mount.stl)
 
@@ -21,7 +21,7 @@ For Batch 1 kit owners, please be aware that the yellow and black wires in the w
 The T-nut used for the Guidler assembly may be loose, either initially or over time. It is recommended during the build to stuff the hole with three short pieces of 1.75mm filament to secure the nut. Once the filament is inserted, cut the ends flush. The nut will be held securely in place by the motor mount after assembly.
 
 **Switch Depressor Alignment (Batch 1)**
-To prevent misalignment of the filament sensors, the depressors on the switches must align with the latch side of the extruder body. Please refer to the build guide for image references. Once installed, test the alignment by inserting a piece of filament and listening for the audible "click" of the switch.
+To prevent misalignment of the filament sensors, the depressors on the switches must align with the latch side of the extruder body. Please take a look at the build guide for image references. Once installed, test the alignment by inserting a piece of filament and listening for the audible "click" of the switch.
 
 **Conch Mount Screw Update (Batch 1)**
 A late update was made to the design after kits were finalized. The lower portion of the Conch Mount now utilizes two M2.5x8 screws. These screws eliminate the need for the drop-in T-nuts and top-mounted screws from the original design, making them redundant. This change also simplifies the removal of the hotend for maintenance.
