@@ -1,5 +1,8 @@
 Below are issues that were corrected for the Batch 2 and Batch 1 releases.
 
+**V81 Parts**
+These are minor updates to get rid of small holes and missing counterbores. This is not a necessary update for users who have V80 parts. 
+
 **V80 Parts**
 New Mid-body and Motor Mount for the Extruder has been released. Use this for both Batch 1 and Batch 2. This eliminates the need for using the two M8x.5mm spacers that are part of the bearing stack for the drive idler gear. A new push-fit installation tool has also been included. This version removes some tolerances and makes it easier to assemble the bearing assembly without the spacers falling out.
 
