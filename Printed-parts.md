@@ -33,6 +33,7 @@ Optional Line Width Settings
 * Top Surface: 110% or .44mm
 * Support: 85% or .34mm
 
-
+We have also included a version tracker that shows what is the most up-to-date part to print:
+`[Version Tracker](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)`
 
 ###### [PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
