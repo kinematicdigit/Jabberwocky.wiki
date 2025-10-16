@@ -34,6 +34,6 @@ Optional Line Width Settings
 * Support: 85% or .34mm
 
 We have also included a version tracker that shows what is the most up-to-date part to print:
-`[Version Tracker](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)`
+[Version Tracker](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)
 
 ###### [PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
