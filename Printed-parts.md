@@ -13,14 +13,19 @@ _Recommended Print settings (ABS or ASA):_
 * Classic Wall Generator (Turn off Arcane)
 * Turn on Detect Thin Walls 
 
+Turn on 5mm of BRIM for the following critical components to prevent any chance of slight warping:
+[b] Conch_Mount
+any front gantry mounts that interface with the Conch Mount. 
+
 _Cooling settings:_
 
 It is recommended to avoid warping or distortion to turn down cooling to a minimum. Warping will cause parts to lift off your build plate and fail. Heat soak your enclosure to ensure a minimum of 45C ambient temperature. 50-55C is ideal if your system can get that high. If your enclosure temperature is higher than 55C then you need to reduce your printing speed through layer time.
 * 0-17% for regular layer cooling
 * 0-25% for bridging at 25% speed
 
-_Optional line width settings:_
+_Optional Settings_
 
+Optional Line Width Settings
 * Default: 112.5% or .45mm
 * First Layer: 115% or .46mm
 * Outer Wall: 112.5% or .45mm
