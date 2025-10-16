@@ -14,8 +14,8 @@ _Recommended Print settings (ABS or ASA):_
 * Turn on Detect Thin Walls 
 
 Turn on 5mm of BRIM for the following critical components to prevent any chance of slight warping:
-[b] Conch_Mount
-any front gantry mounts that interface with the Conch Mount. 
+* [b] Conch_Mount
+* and any front gantry mounts that interface with the Conch Mount. 
 
 _Cooling settings:_
 
