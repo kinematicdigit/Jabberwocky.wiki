@@ -8,7 +8,7 @@ _Recommended Print settings (ABS or ASA):_
 * Translucent material for the LED diffuser
 * ABS or ASA (use only high quality filament, not plus)
 * .2mm layer height
-* 25-40% Gyroid/rectilinear grid/honeycomb infill
+* 30-40% Gyroid/rectilinear grid/honeycomb infill
 * 4 Walls/Top/Bottom
 * Classic Wall Generator (Turn off Arcane)
 * Turn on Detect Thin Walls 
