@@ -35,7 +35,7 @@ Optional Line Width Settings
 
 _Print Supports_
 
-Several parts include built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
+Several parts include built-in print supports (all indicated in green). 
 
 * Extruder Front Cover - 1 part
 * Extruder Guidler - 1 part
@@ -44,9 +44,22 @@ Several parts include built-in print supports (all indicated in green). Carefull
 * Shroud - 4 parts
 * Conch Mount - 3 parts
 
-<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/conch.png" align="left" width="200px"/>
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/frontcover.png" align="left" width="300px" />
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/guilder.png" align="left" width="150px" />
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/midbody.png" align="left" width="300px" />
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/motormount.png" align="left" width="300px" />
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/shroud.png" align="left" width="200px" />
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/conch.png" align="left" width="200px" />
+<br />
+Carefully remove them and sand any remnants left behind or to make contact points smoother.
+<br />
+<br />
 
-We have also included a version tracker that shows what is the most up-to-date part to print:
+<br />
+
+<br />
+
+We have also included a version tracker that shows the most up-to-date part to print:
 [Version Tracker](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)
 
 ###### [PREVIOUS](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview) | [NEXT](https://github.com/kinematicdigit/Jabberwocky/wiki/Hardware-used)
