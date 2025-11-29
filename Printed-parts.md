@@ -1,12 +1,12 @@
 Before you start printing Jabberwocky, it's highly recommended that you tune your printer to ensure dimensional accuracy and pressure advanced (bulging corners will affect tolerances). Proper calibration will help you get the best performance and fit from your prints. 
 
-If you need a calibration model, Terrance has created the [Swiss Cheese Calibration Cube](https://www.printables.com/model/570510-swiss-cheese-calibration-cube), designed specifically to help dial in your settings.
+If you need a calibration model, Terrance has created the [Swiss Cheese Calibration Cube](https://www.printables.com/model/570510-swiss-cheese-calibration-cube), explicitly designed to help dial in your settings.
 
 _Recommended Print settings (ABS or ASA):_
 
 * 0.4mm nozzle
 * Translucent material for the LED diffuser
-* ABS or ASA (use only high quality filament, not plus)
+* ABS or ASA (use only high-quality filament, not plus)
 * .2mm layer height
 * 30-40% Gyroid/rectilinear grid/honeycomb infill
 * 4 Walls/Top/Bottom
@@ -19,7 +19,7 @@ Turn on 5mm of BRIM for the following critical components to prevent any chance 
 
 _Cooling settings:_
 
-It is recommended to avoid warping or distortion to turn down cooling to a minimum. Warping will cause parts to lift off your build plate and fail. Heat soak your enclosure to ensure a minimum of 45C ambient temperature. 50-55C is ideal if your system can get that high. If your enclosure temperature is higher than 55C then you need to reduce your printing speed through layer time.
+It is recommended to avoid warping or distortion to turn down cooling to a minimum. Warping will cause parts to lift off your build plate and fail. Heat-soak your enclosure to ensure a minimum ambient temperature of 45 °C. 50-55 °C is ideal if your system can get that high. If your enclosure temperature is above 55 °C, you need to reduce your printing speed by adjusting layer time.
 * 0-17% for regular layer cooling
 * 0-25% for bridging at 25% speed
 
@@ -32,6 +32,19 @@ Optional Line Width Settings
 * Inner Wall: 112.5% or .45mm
 * Top Surface: 110% or .44mm
 * Support: 85% or .34mm
+
+_Print Supports_
+
+Several parts include built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
+
+* Extruder Front Cover - 1 part
+* Extruder Guidler - 1 part
+* Extruder Midbody - 4 parts
+* Extruder Motor Mount - 1 part
+* Shroud - 4 parts
+* Conch Mount - 3 parts
+
+<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/conch.png" align="left" width="200px"/>
 
 We have also included a version tracker that shows what is the most up-to-date part to print:
 [Version Tracker](https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)
