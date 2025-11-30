@@ -7,6 +7,7 @@ _Recommended Print settings (ABS or ASA):_
 * 0.4mm nozzle
 * Translucent material for the LED diffuser
 * ABS or ASA (use only high-quality filament, not plus)
+* **NO MATERIAL SHRINKAGE** adjustment (this must be set to **default** or parts will not fit properly)
 * .2mm layer height
 * 30-40% Gyroid/rectilinear grid/honeycomb infill
 * 4 Walls/Top/Bottom
