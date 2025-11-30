@@ -41,7 +41,6 @@ Extruder Front Cover - 1 part<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/frontcover.png" align="left" width="400px" />
 <br clear="left"/>
 
-
 Extruder Guidler - 1 part<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/guilder.png" align="left" width="250px" />
 <br clear="left"/>
@@ -50,6 +49,7 @@ Extruder Guidler - 1 part<br clear="left"/>
 Extruder Midbody - 4 parts<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/midbody.png" align="left" width="400px" />
 <br clear="left"/>
+Make sure to remove the middle filament support and check with a piece of filament that it is all clear. If it has a stray filament, I recommend using a 2mm drill bit to clean it up. You can also use a small needle file at the two converging openings to smooth them out.
 
 
 Extruder Motor Mount - 1 part<br clear="left"/>
@@ -60,11 +60,13 @@ Extruder Motor Mount - 1 part<br clear="left"/>
 Shroud - 4 parts<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/shroud.png" align="left" width="400px" />
 <br clear="left"/>
+The surfaces beside the two hinge extensions may need a little light sanding to ensure smooth pivoting. Do not forget the support that is in the blade path (highlights in blue in the image).
 
 
 Conch Mount - 3 parts<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/conch.png" align="left" width="400px" />
 <br clear="left"/>
+You can sand the surface where the supports are to clean up the look. Check by inserting it into the shroud that it is smooth.
 
 
 
