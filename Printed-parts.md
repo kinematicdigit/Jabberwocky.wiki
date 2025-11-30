@@ -9,7 +9,8 @@ _Recommended Print settings (ABS or ASA):_
 * ABS or ASA (use only high-quality filament, not plus)
 * **NO MATERIAL SHRINKAGE** adjustment (this must be set to **default** or parts will not fit properly)
 * .2mm layer height
-* 30-40% Gyroid/rectilinear grid/honeycomb infill
+* .25mm first layer height
+* 30-40% Adaptive Cubic/Gyroid/Rectilinear Grid/Honeycomb infill
 * 4 Walls/Top/Bottom
 * Classic Wall Generator (Turn off Arcane)
 * Turn on Detect Thin Walls 
