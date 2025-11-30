@@ -35,7 +35,7 @@ Optional Line Width Settings
 
 _Print Supports_
 
-Several parts include built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
+Several parts include removable built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
 
 Extruder Front Cover - 1 part<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/frontcover.png" align="left" width="400px" />
