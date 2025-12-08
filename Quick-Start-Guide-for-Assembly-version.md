@@ -6,8 +6,7 @@ Thank you for your support and for purchasing your new toolhead. Before you star
 
 You need to start by printing the correct mounting plate for your printer. Most printers use the MGN12H option, so select the appropriate plate for printing and prepare your installation. We recommend the Split Screw Post mount option for ease of install and most durable option.
 
-
-<img width="1220" alt="image" src="https://github.com/user-attachments/assets/4e692f1d-fcd4-4f9b-a7e1-70048d91e13b" />
+<img width="1407" alt="image" src="https://github.com/user-attachments/assets/ea63fae7-b849-45bb-b750-dfb3c232dd3d" />
 
 Choose the correct one for your system. 1.7mm should work with most systems, but due to inconsistencies between brands and manufacturers, you may need to use a different one. If you take your belts and fold them over with the teeth meshing, you can measure with digital callipers and should have a measurement of 2.3mm as your baseline.
 
