@@ -19,7 +19,8 @@ Turn on 5mm of BRIM for the following **critical AND core components** to preven
 * [b] Conch_Mount
 * and any front gantry mounts that interface with the Conch Mount.
 
-*It is highly recommended to verify these parts on a glass table or marble slab to check for absolute flatness. *
+> [!CAUTION]
+It is highly recommended to verify these parts on a glass table or marble slab to check for absolute flatness. Failing to print absolutely flat will result in a toolhead that is not at a 90 degree angle to your build plate.
 
 _Cooling settings:_
 
