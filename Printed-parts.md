@@ -15,9 +15,10 @@ _Recommended Print settings (ABS or ASA):_
 * Classic Wall Generator (Turn off Arcane)
 * Turn on Detect Thin Walls 
 
-Turn on 5mm of BRIM for the following critical components to prevent any chance of slight warping:
+Turn on 5mm of BRIM for the following **critical AND core components** to prevent any chance of slight warping:
 * [b] Conch_Mount
-* and any front gantry mounts that interface with the Conch Mount. 
+* and any front gantry mounts that interface with the Conch Mount.
+**It is highly recommended to verify these parts on a glass table or marble slab to check for absolute flatness. **
 
 _Cooling settings:_
 
