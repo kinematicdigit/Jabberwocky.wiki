@@ -12,8 +12,7 @@ _Recommended Print settings (ABS or ASA):_
 * .25mm first layer height
 * 30-40% Adaptive Cubic/Gyroid/Rectilinear Grid/Honeycomb infill
 * 4 Walls/Top/Bottom
-* Classic Wall Generator (Turn off Arcane)
-* Turn on Detect Thin Walls 
+* Arachne Wall Generation (Turn off Classic Walls and Detect Thin Walls)
 
 Turn on 5mm of BRIM for the following **critical AND core components** to prevent any chance of slight warping:
 * [b] Conch_Mount
