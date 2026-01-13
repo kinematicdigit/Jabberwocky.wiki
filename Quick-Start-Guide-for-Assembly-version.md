@@ -5,6 +5,12 @@ Thank-you for your support and for purchasing your new toolhead. Before you star
 <img width="1362" alt="image" src="https://github.com/user-attachments/assets/8cc306ae-ce68-427e-a1b5-f15d75f1f15e" />
 <br>
 
+
+Next step is to look at this video link 
+to verify that nothing has shifted or 
+fallen out of calibration from shipping:
+[Click for the video](https://www.youtube.com/watch?v=reta1sg5uz0)
+
 ***
 
 | **Split Screw Post Mount Instructions** | |
