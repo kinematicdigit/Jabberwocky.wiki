@@ -13,11 +13,9 @@ Before you start, familiarize yourself with the toolhead and the common terms us
 ***
 
 ### 2. Jabberwocky Pre-Flight Video
-Next, go to the video link to verify that nothing has shifted or fallen out of calibration from shipping:
-[Click for the video](https://www.youtube.com/watch?v=reta1sg5uz0)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/reta1sg5uz0?si=tuc2_aQrlhdr58wK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+Next, click on the thumbnail to the video link to watch a short 5-minute video to check that nothing has shifted or fallen out of calibration from shipping:
+[<img height="300" alt="image" src="https://github.com/user-attachments/assets/bd3f1583-103a-42c1-8dcc-840e1cd65def" />
+](https://www.youtube.com/watch?v=reta1sg5uz0)
 
 ***
 
