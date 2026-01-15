@@ -6,7 +6,6 @@
   - [CAD Overview](https://github.com/kinematicdigit/Jabberwocky/wiki/CAD-Overview)
 
 </details>
-
 <details open>
 <summary>Preparing to build</summary>
 </br>
