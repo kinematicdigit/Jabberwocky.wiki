@@ -16,7 +16,7 @@
   - [Electronics used](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
 </details>
 
-<details>
+<details open>
 <summary>Building Jabberwocky Toolhead - V82</summary>
 </br>
 
