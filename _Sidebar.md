@@ -27,7 +27,6 @@
 <details>
 <summary>Jabberwocky Toolhead - Assembled Kits Quick Start Guide>
 </br>
-### Coming soon.
 [Assembly Kit Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
 
 </details>
