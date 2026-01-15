@@ -24,8 +24,6 @@
 
 </details>
 
-[Assembly Kit Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
-
 <details>
 <summary>Building Jabberwocky Toolhead - V81 and older</summary>
 </br>
@@ -39,6 +37,7 @@
 </details>
 
 
+[Assembly Kit Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
 [Jabberwocky Errata - Batch 1 & 2 Changes](https://github.com/kinematicdigit/Jabberwocky/wiki/Jabberwocky-Errata)
 [Jabberwocky Printed Parts Version Tracker](
 https://github.com/kinematicdigit/Jabberwocky/wiki/Printed-Parts-Version-Tracker)
