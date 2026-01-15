@@ -1,5 +1,5 @@
 <details open>
-<summary>**Introduction**</summary>
+<summary>Introduction</summary>
   </br>
 
   - [Welcome to Jabberwocky wiki!](https://github.com/kinematicdigit/Jabberwocky/wiki)
@@ -18,7 +18,6 @@
 <details open>
 <summary>Building Jabberwocky Toolhead - V82</summary>
 </br>
-
 ### Coming soon.
 
 </details>
