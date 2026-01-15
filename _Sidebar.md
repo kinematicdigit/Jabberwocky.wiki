@@ -1,5 +1,5 @@
 <details open>
-<summary>Introduction</summary>
+<summary>**Introduction**</summary>
   </br>
 
   - [Welcome to Jabberwocky wiki!](https://github.com/kinematicdigit/Jabberwocky/wiki)
@@ -16,8 +16,27 @@
   - [Electronics used](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
 </details>
 
-<details open>
-<summary>Building Jabberwocky Toolhead</summary>
+<details>
+<summary>Building Jabberwocky Toolhead - V82</summary>
+</br>
+
+### Coming soon.
+
+</details>
+
+<details>
+<summary>Jabberwocky Toolhead - Assembled Kits Quick Start Guide>
+</br>
+### Coming soon.
+[Assembly Kit Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
+
+</details>
+
+
+
+
+<details>
+<summary>Building Jabberwocky Toolhead - V81 and older</summary>
 </br>
 
   - [1. Extruder Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/1.-Extruder-Assembly)
@@ -27,6 +46,7 @@
     - [4.1. Voron 2.4 / Trident mounting](https://github.com/kinematicdigit/Jabberwocky/wiki/4.1.-Voron-2.4-&-Trident--mount)
     - [4.2. Voron Micron](https://github.com/kinematicdigit/Jabberwocky/wiki/4.2.-Voron-Micron)
 </details>
+
 
 [Jabberwocky Errata - Batch 1 & 2 Changes](https://github.com/kinematicdigit/Jabberwocky/wiki/Jabberwocky-Errata)
 [Jabberwocky Printed Parts Version Tracker](
