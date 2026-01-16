@@ -18,7 +18,7 @@
 <details open>
 <summary>Building Jabberwocky Toolhead - V82</summary>
 </br>
-### Coming soon.
+Coming soon.
 
 </details>
 
