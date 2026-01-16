@@ -1,5 +1,22 @@
 Below are issues that were corrected for the Batch 2 and Batch 1 releases.
 
+**V82 Parts**
+More info to come at official release:
+- Split Screw Post Mount - new carriage mounting system.
+- Front mount block plate - now includes a keyhole so the mount screw can be preinstalled in the conch mount to receive it.
+- Front mount block plate - new double belt clamp system to better support high tension belts found in AWD systems.
+- LED_Carrier_LDO - tighter tolerance for better fit.
+- NH36 Mounting Bracket - Slimmer design for better wire management.
+- NH36 Mounting Bracket Strain Relief Offset - new tube offset that keeps it away from the main cable
+- Shroud Body - Wire channel updates and deeper channels.
+- Blade Holder LDO - new print orientation to make it stronger and easier to install.
+- Conch Mount - Corrected for some misalignment issues if the screws were too tight. The mount screw can now be partially preloaded to make installation on the carriage mount easier.
+- Bearing Install Cap - smaller install cap so it can be used for installing bearings in both motor and mid-body
+- Mid Body ECAS - geometry and engineering changes to improve flow (improvements made to address poorly tuned prints or to compensate for build quality). A new bearing-void profile has been designed, and an improved boss helps ensure correct bearing installation. These improvements will also extend the life of the kinetic parts. ECAS body and future P4-M10 bodies have been strengthened.
+- Motor Mount - geometry and engineering changes to match improvements made in the Mid Body. Additional countermeasures adjusted to motor mounts to prevent over-tightening of the main drive gear.
+- Guidler - adjusted geometry to compensate for improvements made in the mid-body and to increase the strength of the part.
+- Several removable print supports have been redesigned and use wave supports to make it easier and cleaner to remove.
+
 **V81 Parts**
 These are minor updates to get rid of small holes and missing counterbores. This is not a necessary update for users who have V80 parts. 
 
