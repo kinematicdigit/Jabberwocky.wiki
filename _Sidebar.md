@@ -41,7 +41,7 @@ Coming soon...
     - [4.2. Voron Micron](https://github.com/kinematicdigit/Jabberwocky/wiki/4.2.-Voron-Micron)
 </details>
 
-[Assembly Kit Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
+[Jabberwocky Assembly Kit - Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
 
 [Jabberwocky Errata - revision history](https://github.com/kinematicdigit/Jabberwocky/wiki/Jabberwocky-Errata)
 
