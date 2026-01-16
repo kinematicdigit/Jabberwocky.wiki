@@ -15,10 +15,11 @@
   - [Electronics used](https://github.com/kinematicdigit/Jabberwocky/wiki/Elerctronics-used)
 </details>
 
-<details open>
+<details>
 <summary>Building Jabberwocky Toolhead - V82</summary>
 </br>
-Coming soon.
+
+Coming soon...
 
 </details>
 
@@ -29,6 +30,12 @@ Coming soon.
   - [1. Extruder Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/1.-Extruder-Assembly)
   - [2. Extruder Front Cover Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/2.-Extruder-Front-Cover)
   - [3. Lower Toolhead Assembly](https://github.com/kinematicdigit/Jabberwocky/wiki/3.-Lower-Toolhead)
+</details>
+
+<details>
+<summary>Mounting to Printer</summary>
+</br>
+
   - [4. Mount to printer](https://github.com/kinematicdigit/Jabberwocky/wiki/4.-Mount-to-printer)
     - [4.1. Voron 2.4 / Trident mounting](https://github.com/kinematicdigit/Jabberwocky/wiki/4.1.-Voron-2.4-&-Trident--mount)
     - [4.2. Voron Micron](https://github.com/kinematicdigit/Jabberwocky/wiki/4.2.-Voron-Micron)
