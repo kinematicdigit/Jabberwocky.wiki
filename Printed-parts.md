@@ -43,8 +43,7 @@ These optional line settings ensure the correct overlap between filament lines, 
 Several parts include removable built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
 
 Extruder Front Cover - 1 part<br clear="left"/>
-<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/frontcover.png" align="left" width="400px" />
-<br clear="left"/>
+<img src="https://github.com/user-attachments/assets/33aa16f6-1d51-4e2f-9b89-f52767ee48c4" width="250px"/>
 
 Extruder Guidler - 1 part<br clear="left"/>
 <img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/guilder.png" align="left" width="250px" />
@@ -69,8 +68,7 @@ The surfaces beside the two hinge extensions may need a little light sanding to 
 
 
 Conch Mount - 3 parts<br clear="left"/>
-<img src="https://github.com/kinematicdigit/Jabberwocky/blob/main/Images/printsupports/conch.png" align="left" width="400px" />
-<br clear="left"/>
+<img alt="image" src="https://github.com/user-attachments/assets/4df77122-0bcb-4483-85a7-e09b46047a35" width="250px"/>
 You can sand the surface where the supports are to clean up the look. Check by inserting it into the shroud that it is smooth.
 
 
