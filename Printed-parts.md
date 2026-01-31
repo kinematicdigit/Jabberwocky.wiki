@@ -67,10 +67,8 @@ Shroud - 4 parts<br clear="left"/>
 The surfaces beside the two hinge extensions may need a little light sanding to ensure smooth pivoting. Do not forget the support that is in the blade path (highlights in blue in the image).
 
 
-Conch Mount - 3 parts<br clear="left"/>
+Conch Mount - 2 parts<br clear="left"/>
 <img alt="image" src="https://github.com/user-attachments/assets/4df77122-0bcb-4483-85a7-e09b46047a35" width="250px"/>
-You can sand the surface where the supports are to clean up the look. Check by inserting it into the shroud that it is smooth.
-
 
 
 We have also included a version tracker that shows the most up-to-date part to print:
