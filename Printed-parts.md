@@ -2,7 +2,7 @@ Before you start printing Jabberwocky, it's highly recommended that you tune you
 
 If you need a calibration model, Terrance has created the [Swiss Cheese Calibration Cube](https://www.printables.com/model/570510-swiss-cheese-calibration-cube), explicitly designed to help dial in your settings.
 
-_Recommended Print settings (ABS or ASA):_
+### _Recommended Print settings (ABS or ASA):_
 
 * 0.4mm nozzle
 * Translucent material for the LED diffuser
@@ -21,13 +21,13 @@ Turn on 5mm of BRIM for the following **critical AND core components** to preven
 > [!CAUTION]
 It is highly recommended to verify these parts on a glass table or marble slab to check for absolute flatness. Failing to print absolutely flat will result in a toolhead that is not at a 90 degree angle to your build plate.
 
-_Cooling settings:_
+### _Cooling settings:_
 
 It is recommended to avoid warping or distortion to turn down cooling to a minimum. Warping will cause parts to lift off your build plate and fail. Heat-soak your enclosure to ensure a minimum ambient temperature of 45 °C. 50-55 °C is ideal if your system can get that high. If your enclosure temperature is above 55 °C, you need to reduce your printing speed by adjusting layer time.
 * 0-17% for regular layer cooling
 * 0-25% for bridging at 25% speed
 
-_Optional Settings_
+### _Optional Settings_
 
 Optional Line Width Settings
 * Default: 112.5% or .45mm
@@ -37,7 +37,7 @@ Optional Line Width Settings
 * Top Surface: 110% or .44mm
 * Support: 85% or .34mm
 
-_Print Supports_
+### _Print Supports_
 
 Several parts include removable built-in print supports (all indicated in green). Carefully remove them and sand any remnants left behind or to make contact points smoother.
 
