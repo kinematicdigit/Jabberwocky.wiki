@@ -29,7 +29,8 @@ It is recommended to avoid warping or distortion to turn down cooling to a minim
 
 ### _Optional Settings_
 
-Optional Line Width Settings
+These optional line settings ensure the correct overlap between filament lines, increasing strength and preventing delamination. 
+
 * Default: 112.5% or .45mm
 * First Layer: 115% or .46mm
 * Outer Wall: 112.5% or .45mm
