@@ -36,9 +36,7 @@
 <summary>Mounting to Printer</summary>
 </br>
 
-  - [4. Mount to printer](https://github.com/kinematicdigit/Jabberwocky/wiki/4.-Mount-to-printer)
-    - [4.1. Voron 2.4 / Trident mounting](https://github.com/kinematicdigit/Jabberwocky/wiki/4.1.-Voron-2.4-&-Trident--mount)
-    - [4.2. Voron Micron](https://github.com/kinematicdigit/Jabberwocky/wiki/4.2.-Voron-Micron)
+  - [4. Coming Soon]
 </details>
 
 [Jabberwocky Assembly Kit - Quick Start Guide](https://github.com/kinematicdigit/Jabberwocky/wiki/Quick-Start-Guide-for-Assembly-version)
