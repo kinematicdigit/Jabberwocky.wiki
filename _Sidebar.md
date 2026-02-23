@@ -19,7 +19,7 @@
 <summary>Building Jabberwocky Toolhead - V82</summary>
 </br>
 
-Coming soon...
+[V82 Build Guide](https://github.com/kinematicdigit/Jabberwocky/blob/main/STLs/Documentation/Jabberwocky_Build_Guide_V82.pdf)
 
 </details>
 
