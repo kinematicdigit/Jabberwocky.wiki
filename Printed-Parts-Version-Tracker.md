@@ -11,23 +11,23 @@
  </tr>
  <tr>
   <td>[a] Motor_Mount</td>
-  <td>V81</td>
-  <td>09/17/25</td>
+  <td>V82</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>[ab] Guidler</td>
-  <td>V76</td>
-  <td>06/29/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>Mid_Body_ECAS</td>
-  <td>V81</td>
-  <td>09/17/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>Mid_Body_M10</td>
-  <td>V81</td>
-  <td>09/17/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>washer_pre_V78</td>
@@ -39,13 +39,13 @@
  </tr>
  <tr>
   <td>[a] Front_Body</td>
-  <td>V66</td>
+  <td>V82</td>
   <td>06/01/25</td>
  </tr>
  <tr>
   <td>[ab] Blade_Holder_LDO_37</td>
-  <td></td>
-  <td>06/01/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>[ab] Extruder_Lever_Lock</td>
@@ -79,18 +79,18 @@
  </tr>
 <tr>
   <td>Front_Body_Emount</td>
-  <td></td>
-  <td>07/23/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>NH36_Mounting_Bracket_strain_relief</td>
-  <td></td>
-  <td>06/1/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>NH36_Mounting_Bracket</td>
-  <td>V70</td>
-  <td>06/29/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
 <tr>
   <td colspan="3">LOWER TOOLHEAD</td>
@@ -102,8 +102,8 @@
  </tr>
  <tr>
   <td>[b] Conch_Mount</td>
-  <td>V81</td>
-  <td>09/03/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>[mc] Shroud_Body-no_supports.3mf</td>
@@ -117,13 +117,13 @@
  </tr>
  <tr>
   <td>LED_Carrier_LDO</td>
-  <td></td>
-  <td>06/10/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
  <tr>
   <td>Shroud_Body</td>
-  <td>V78</td>
-  <td>07/03/25</td>
+  <td>V82</td>
+  <td>02/22/26<</td>
  </tr>
 
  
