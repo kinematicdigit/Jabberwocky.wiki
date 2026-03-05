@@ -17,17 +17,17 @@
  <tr>
   <td>[ab] Guidler</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>Mid_Body_ECAS</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>Mid_Body_M10</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>washer_pre_V78</td>
@@ -45,7 +45,7 @@
  <tr>
   <td>[ab] Blade_Holder_LDO_37</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>[ab] Extruder_Lever_Lock</td>
@@ -80,17 +80,17 @@
 <tr>
   <td>Front_Body_Emount</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>NH36_Mounting_Bracket_strain_relief</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>NH36_Mounting_Bracket</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
 <tr>
   <td colspan="3">LOWER TOOLHEAD</td>
@@ -103,7 +103,7 @@
  <tr>
   <td>[b] Conch_Mount</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>[mc] Shroud_Body-no_supports.3mf</td>
@@ -118,12 +118,12 @@
  <tr>
   <td>LED_Carrier_LDO</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
  <tr>
   <td>Shroud_Body</td>
   <td>V82</td>
-  <td>02/22/26<</td>
+  <td>02/22/26</td>
  </tr>
 
  
