@@ -19,8 +19,7 @@ We’ve worked closely with LDO Motors, who have supplied us with premium-qualit
 | M3x45 SHCS                                       | 1        |
 | M4x16mm Steel Dowel Pin                          | 1        |
 | M4x18mm Steel Dowel Pin                          | 2        |
-| M8x11x0.5 shim/washer                            | 2        |
-| M3 Nut                                           | 2        |
+| M3 Nut                                           | 1        |
 | LDO 1515 Slide in T Nuts                         | 10       |
 | Bowden Collet                                    | 1        |
 | 6x3 Magnets (N52)                                | 2        |
